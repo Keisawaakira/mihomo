@@ -1,4 +1,4 @@
-﻿package sing_tun
+package sing_tun
 
 import (
 	"context"
@@ -22,7 +22,7 @@ import (
 	LC "github.com/metacubex/mihomo/listener/config"
 	"github.com/metacubex/mihomo/listener/sing"
 	"github.com/metacubex/mihomo/log"
-    mihomoTunnel "github.com/metacubex/mihomo/tunnel"
+	mihomoTunnel "github.com/metacubex/mihomo/tunnel"
 	"golang.org/x/exp/constraints"
 
 	tun "github.com/metacubex/sing-tun"
@@ -559,7 +559,7 @@ func New(options LC.Tun, tunnel C.Tunnel, additions ...inbound.Addition) (l *Lis
 	}
 	l.addrStr = fmt.Sprintf("%s(%s,%s), mtu: %d, auto route: %v, auto redir: %v, ip stack: %s, dns mode: %s",
 		tunName, tunOptions.Inet4Address, tunOptions.Inet6Address, tunMTU, options.AutoRoute, options.AutoRedirect, options.Stack, options.DNSMode)
-	log.Warnln(
+	log.Debugln(
 		"[TUN] diag start: stack=%s mtu=%d gso=%v gso_max_size=%d udp_timeout=%s auto_route=%v auto_redirect=%v strict_route=%v endpoint_independent_nat=%v dns_hijack=%d auto_detect_interface=%v exclude_process=%d exclude_process_path=%d",
 		options.Stack,
 		tunMTU,
