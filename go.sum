@@ -1,7 +1,5 @@
-github.com/Keisawaakira/sing-tun v0.4.17-0.20260307121557-ef053a637bb9 h1:pYkgujjuEv9JuJXoN8FGcNh1qGLGo6IL8CV8qnnWyKw=
-github.com/Keisawaakira/sing-tun v0.4.17-0.20260307121557-ef053a637bb9/go.mod h1:B6yQeNjcKWNcVCv14vCmZgKvlk9qycYS0j8E0jX9flI=
-github.com/Keisawaakira/sing-tun v0.4.17-0.20260307132812-10af0e1c384a h1:dPtCcAgGvlhKvflhm+3ny0FClH9ty2Zo41i8fFXLSgs=
-github.com/Keisawaakira/sing-tun v0.4.17-0.20260307132812-10af0e1c384a/go.mod h1:B6yQeNjcKWNcVCv14vCmZgKvlk9qycYS0j8E0jX9flI=
+github.com/Keisawaakira/sing-tun v0.4.30-0.20261214003957-3af27448b8aa h1:xjt7IxnA8TrczUF9+QbQwXPYSnSdA4fln57dHEUlbSY=
+github.com/Keisawaakira/sing-tun v0.4.30-0.20261214003957-3af27448b8aa/go.mod h1:eCWMOzQLc804EJBORaOxUOHzqTjb8qbCnO2tbsQF1vA=
 github.com/RyuaNerin/go-krypto v1.3.0 h1:smavTzSMAx8iuVlGb4pEwl9MD2qicqMzuXR2QWp2/Pg=
 github.com/RyuaNerin/go-krypto v1.3.0/go.mod h1:9R9TU936laAIqAmjcHo/LsaXYOZlymudOAxjaBf62UM=
 github.com/RyuaNerin/testingutil v0.1.0 h1:IYT6JL57RV3U2ml3dLHZsVtPOP6yNK7WUVdzzlpNrss=
@@ -167,8 +165,6 @@ github.com/metacubex/sing-shadowsocks v0.2.14 h1:P9HUtAPRVa24sB0dHwwTUkaEu5V0A8F
 github.com/metacubex/sing-shadowsocks v0.2.14/go.mod h1:kUDOwF06u5/zSkwPQa0BSdYLa1a7XtGVFik1/VSTkN0=
 github.com/metacubex/sing-shadowsocks2 v0.2.8 h1:6MoODu7BAcnwIC0w9muq+2LZVz01wWD07L5IRhOty9Q=
 github.com/metacubex/sing-shadowsocks2 v0.2.8/go.mod h1:vOEbfKC60txi0ca+yUlqEwOGc3Obl6cnSgx9Gf45KjE=
-github.com/metacubex/sing-tun v0.4.30 h1:I2uduvwspsREhnEJ3PAOZKE/tIYgwy2TN/ipPWTBjNA=
-github.com/metacubex/sing-tun v0.4.30/go.mod h1:eCWMOzQLc804EJBORaOxUOHzqTjb8qbCnO2tbsQF1vA=
 github.com/metacubex/sing-vmess v0.2.5 h1:m9Zt5I27lB9fmLMZfism9sH2LcnAfShZfwSkf6/KJoE=
 github.com/metacubex/sing-vmess v0.2.5/go.mod h1:AwtlzUgf8COe9tRYAKqWZ+leDH7p5U98a0ZUpYehl8Q=
 github.com/metacubex/sing-wireguard v0.0.0-20261002050126-e5fa1a607406 h1:sronRtbNXPCT9sOpcsISq87w4mLufxP7mQFUEg+zUCY=

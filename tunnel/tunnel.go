@@ -563,7 +563,8 @@ func listenExcludedUDP(ctx context.Context, metadata *C.Metadata) (C.PacketConn,
 	if err := resolveExcludedUDPMetadata(ctx, dialMetadata); err != nil {
 		return nil, nil, err
 	}
-	pc, err := dialer.ListenPacket(ctx, "udp", "", dialMetadata.AddrPort(), dialer.WithResolver(resolver.DirectHostResolver))
+	packetDialer := dialer.NewDialer(dialer.WithResolver(resolver.DirectHostResolver))
+	pc, err := packetDialer.ListenDirectUDP(ctx, dialMetadata.AddrPort(), dialMetadata.SrcPort)
 	if err != nil {
 		return nil, nil, err
 	}

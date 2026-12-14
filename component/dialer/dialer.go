@@ -7,6 +7,7 @@ import (
 	"net"
 	"net/netip"
 	"os"
+	"runtime"
 	"strings"
 	"sync"
 	"syscall"
@@ -426,6 +427,23 @@ func (d Dialer) DialContext(ctx context.Context, network, address string) (net.C
 
 func (d Dialer) ListenPacket(ctx context.Context, network, address string, rAddrPort netip.AddrPort) (net.PacketConn, error) {
 	return ListenPacket(ctx, ParseNetwork(network, rAddrPort.Addr()), address, rAddrPort, WithOption(d.Opt))
+}
+
+func (d Dialer) ListenDirectUDP(ctx context.Context, rAddrPort netip.AddrPort, srcPort uint16) (net.PacketConn, error) {
+	pc, err := d.ListenPacket(ctx, "udp", "", rAddrPort)
+	if err != nil {
+		return nil, err
+	}
+	if runtime.GOOS == "darwin" || runtime.GOOS == "ios" {
+		// macOS can assign the IPv4 client's port to an IPv6 wildcard socket. After the
+		// client closes, TUN replies would loop back into that socket (#3302, #3349).
+		// Keep the port occupied until the replacement socket is bound.
+		if addr, ok := pc.LocalAddr().(interface{ AddrPort() netip.AddrPort }); ok && addr.AddrPort().Port() == srcPort {
+			defer pc.Close()
+			return d.ListenPacket(ctx, "udp", "", rAddrPort)
+		}
+	}
+	return pc, nil
 }
 
 func NewDialer(options ...Option) Dialer {
